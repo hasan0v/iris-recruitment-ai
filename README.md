@@ -1,29 +1,34 @@
-# IRIS - Intelligent Recruitment Information System
+# IRIS Recruitment AI
 
-**An AI-powered HR recruitment platform that automates CV evaluation and candidate ranking using OpenAI's GPT-4.**
+An AI recruitment platform for CV analysis, weighted candidate scoring, and HR decision support.
 
-![Python](https://img.shields.io/badge/python-v3.10+-blue.svg)
-![Flask](https://img.shields.io/badge/Flask-v2.0+-green.svg)
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+| Field | Value |
+| --- | --- |
+| Focus | Applied AI and HR technology |
+| Status | Active portfolio project |
 
-## 🌟 Overview
+## Overview
+
+An AI recruitment platform for CV analysis, weighted candidate scoring, and HR decision support.
+
+## Project details
 
 IRIS is a modern HR recruitment management system that leverages artificial intelligence to streamline the hiring process. The platform automatically parses CVs, scores candidates against job requirements, and provides HR professionals with data-driven insights for making informed hiring decisions.
 
-### 🎯 Key Features
+### Features
 
-- **🤖 AI-Powered CV Analysis**: Automatic parsing and intelligent scoring using OpenAI GPT-4
-- **👥 Dual Role System**: Separate interfaces for HR professionals and job applicants
-- **📄 Multi-Format CV Support**: PDF and DOCX file upload and processing
-- **⚖️ Weighted Scoring**: Customizable evaluation criteria with adjustable weights
-- **📊 Real-time Updates**: Live scoring updates using WebSocket technology
-- **📈 Comprehensive Analytics**: Detailed scoring breakdowns and candidate rankings
-- **🔒 Secure Authentication**: Role-based access control and secure user management
-- **🐳 Docker Ready**: Containerized deployment for easy setup and scaling
+- **AI-Powered CV Analysis**: Automatic parsing and intelligent scoring using OpenAI GPT-4
+- **Dual Role System**: Separate interfaces for HR professionals and job applicants
+- **Multi-Format CV Support**: PDF and DOCX file upload and processing
+- **Weighted Scoring**: Customizable evaluation criteria with adjustable weights
+- **Real-time Updates**: Live scoring updates using WebSocket technology
+- **Comprehensive Analytics**: Detailed scoring breakdowns and candidate rankings
+- **Secure Authentication**: Role-based access control and secure user management
+- **Docker Ready**: Containerized deployment for easy setup and scaling
 
-## 🏗️ Architecture
+## Architecture
 
-### Technology Stack
+### Technology
 
 - **Backend**: Flask (Python 3.10+)
 - **Database**: MySQL with SQLAlchemy ORM
@@ -35,31 +40,31 @@ IRIS is a modern HR recruitment management system that leverages artificial inte
 - **Deployment**: Docker & Docker Compose
 - **Production Server**: Waitress WSGI
 
-### Project Structure
+### Architecture
 
 ```text
 iris/
-├── app.py                 # Flask application factory
-├── models.py              # SQLAlchemy database models
-├── config.py              # Configuration management
-├── requirements.txt       # Python dependencies
-├── Dockerfile            # Docker container configuration
-├── docker-compose.yml    # Multi-container orchestration
-├── forms.py              # WTForms for user input validation
-├── utils.py              # Utility functions (CV parsing, AI scoring)
-├── decorators.py         # Custom decorators for authorization
-├── auth.py               # Authentication blueprint
-├── hr.py                 # HR-specific routes and functionality
-├── applicant.py          # Applicant-specific routes and functionality
-├── static/               # Static assets (CSS, images, SCSS)
-├── templates/            # Jinja2 HTML templates
-│   ├── auth/            # Authentication templates
-│   ├── hr/              # HR dashboard templates
-│   └── applicant/       # Applicant dashboard templates
-└── uploads/             # CV file storage directory
+ app.py                 # Flask application factory
+ models.py              # SQLAlchemy database models
+ config.py              # Configuration management
+ requirements.txt       # Python dependencies
+ Dockerfile            # Docker container configuration
+ docker-compose.yml    # Multi-container orchestration
+ forms.py              # WTForms for user input validation
+ utils.py              # Utility functions (CV parsing, AI scoring)
+ decorators.py         # Custom decorators for authorization
+ auth.py               # Authentication blueprint
+ hr.py                 # HR-specific routes and functionality
+ applicant.py          # Applicant-specific routes and functionality
+ static/               # Static assets (CSS, images, SCSS)
+ templates/            # Jinja2 HTML templates
+    auth/            # Authentication templates
+    hr/              # HR dashboard templates
+    applicant/       # Applicant dashboard templates
+ uploads/             # CV file storage directory
 ```
 
-## 🚀 Quick Start
+## Getting started
 
 ### Prerequisites
 
@@ -73,8 +78,7 @@ iris/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/hasan0v/hris.git
-   cd iris
+
    ```
 
 2. **Create environment file**
@@ -82,7 +86,7 @@ iris/
    ```bash
    cp .env.example .env
    ```
-   
+
    Configure your `.env` file:
 
    ```env
@@ -116,8 +120,7 @@ iris/
 1. **Clone and setup virtual environment**
 
    ```bash
-   git clone https://github.com/hasan0v/hris.git
-   cd iris
+
    python -m venv venv
    source venv/bin/activate  # On Windows: venv\Scripts\activate
    ```
@@ -150,7 +153,7 @@ iris/
    flask run
    ```
 
-## 📋 Usage Guide
+## Usage Guide
 
 ### For HR Professionals
 
@@ -204,21 +207,21 @@ The system evaluates CVs across six key dimensions:
 
 Each dimension is scored 0.0-5.0, then weighted according to HR preferences to produce a final score.
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 
 | Variable | Description | Default | Required |
 |----------|-------------|---------|----------|
-| `SECRET_KEY` | Flask session encryption key | - | ✅ |
-| `OPENAI_API_KEY` | OpenAI API access token | - | ✅ |
-| `MYSQL_USER` | MySQL database username | - | ✅ |
-| `MYSQL_PASSWORD` | MySQL database password | - | ✅ |
-| `MYSQL_HOST` | MySQL server hostname | `localhost` | ✅ |
-| `MYSQL_PORT` | MySQL server port | `3306` | ❌ |
-| `MYSQL_DB` | Database name | `iris_db` | ❌ |
-| `FLASK_ENV` | Flask environment mode | `production` | ❌ |
-| `FLASK_DEBUG` | Enable debug mode | `0` | ❌ |
+| `SECRET_KEY` | Flask session encryption key | - | |
+| `OPENAI_API_KEY` | OpenAI API access token | - | |
+| `MYSQL_USER` | MySQL database username | - | |
+| `MYSQL_PASSWORD` | MySQL database password | - | |
+| `MYSQL_HOST` | MySQL server hostname | `localhost` | |
+| `MYSQL_PORT` | MySQL server port | `3306` | |
+| `MYSQL_DB` | Database name | `iris_db` | |
+| `FLASK_ENV` | Flask environment mode | `production` | |
+| `FLASK_DEBUG` | Enable debug mode | `0` | |
 
 ### File Upload Limits
 
@@ -227,7 +230,7 @@ Each dimension is scored 0.0-5.0, then weighted according to HR preferences to p
 - **Storage limit**: 5 CVs per applicant
 - **Upload directory**: `./uploads/`
 
-## 🛠️ API Documentation
+## API Documentation
 
 ### Authentication Endpoints
 
@@ -252,7 +255,7 @@ Each dimension is scored 0.0-5.0, then weighted according to HR preferences to p
 - `POST /applicant/application/withdraw/<id>` - Withdraw application
 - `POST /applicant/cv/delete/<id>` - Delete CV
 
-## 🎨 Customization
+## Customization
 
 ### Adding Custom Scoring Criteria
 
@@ -266,7 +269,7 @@ Each dimension is scored 0.0-5.0, then weighted according to HR preferences to p
 - Compile with: `flask compile-sass`
 - Bootstrap 5 framework for responsive design
 
-## 🧪 Testing
+## Testing
 
 ### Manual Testing Commands
 
@@ -291,7 +294,7 @@ flask cleanup-uploads --days 7
 - [ ] CSV export functionality
 - [ ] Role-based access control
 
-## 🚀 Deployment
+## Deployment
 
 ### Production Considerations
 
@@ -323,7 +326,7 @@ class ProductionConfig(Config):
     # Add production-specific settings
 ```
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -339,18 +342,18 @@ class ProductionConfig(Config):
 - Test both success and failure scenarios
 - Update documentation for new features
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **OpenAI** for providing the GPT-4 API
 - **Flask** ecosystem for the robust web framework
 - **Bootstrap** for responsive UI components
 - **PDFMiner** and **python-docx** for document parsing capabilities
 
-## 📞 Support
+## Support
 
 For support and questions:
 
@@ -360,4 +363,13 @@ For support and questions:
 
 ---
 
-Made with ❤️ for modern HR professionals
+## Repository
+
+```bash
+git clone https://github.com/hasan0v/iris-recruitment-ai.git
+cd iris-recruitment-ai
+```
+
+## Status
+
+Active portfolio project.
