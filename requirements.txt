@@ -16,7 +16,7 @@ eventlet # Or gevent, needed for Flask-SocketIO production/async
 
 # CV Parsing
 pdfminer.six>=20221105
-python-docx>=1.0
+python-docx>=1.2.0
 
 # OpenAI API Client
 openai>=1.0
