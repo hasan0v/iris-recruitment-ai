@@ -1,0 +1,21 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime uploads contain applicant data
+uploads/*
+!uploads/.gitkeep
+
+# Runtime and editor files
+*.log
+.DS_Store
+.idea/
+.vscode/
