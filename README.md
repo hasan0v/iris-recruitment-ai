@@ -361,6 +361,12 @@ For support and questions:
 - Contact the development team
 - Check the documentation for common solutions
 
+## Responsible AI and data handling
+
+IRIS treats candidate documents and model-generated assessments as sensitive decision-support data. Production deployments should enforce human review, data minimization, retention controls, role-based access, and environment-based secret management.
+
+Security reports must not include real applicant data or credentials. See [SECURITY.md](SECURITY.md) for vulnerability reporting, applicant-data safeguards, deployment requirements, and responsible-AI expectations.
+
 ---
 
 ## Repository
