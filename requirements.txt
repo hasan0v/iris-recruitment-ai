@@ -11,7 +11,7 @@ Flask-Login>=0.5
 
 # Real-time Communication
 Flask-SocketIO>=5.0
-python-socketio>=5.0 # Required by Flask-SocketIO
+python-socketio>=5.16.4 # Required by Flask-SocketIO
 eventlet # Or gevent, needed for Flask-SocketIO production/async
 
 # CV Parsing
