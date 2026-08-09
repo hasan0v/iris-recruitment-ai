@@ -1,0 +1,29 @@
+name: Quality checks
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile Python sources
+        run: python -m compileall -q -x '(^|/)(\.git|uploads|static|templates)/' .
+      - name: Check repository for tracked local secrets
+        shell: bash
+        run: |
+          if git ls-files | grep -E '(^|/)(\.env|.*\.pem|.*\.key)$'; then
+            echo "Tracked secret-like files found"
+            exit 1
+          fi

@@ -7,6 +7,8 @@ An AI recruitment platform for CV analysis, weighted candidate scoring, and HR d
 | Focus | Applied AI and HR technology |
 | Status | Active portfolio project |
 
+**Engineering notes:** [Evaluation plan](docs/EVALUATION.md) · [Security and responsible AI](SECURITY.md) · [Quality workflow](.github/workflows/quality.yml)
+
 ## Overview
 
 An AI recruitment platform for CV analysis, weighted candidate scoring, and HR decision support.
