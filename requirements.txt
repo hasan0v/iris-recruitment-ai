@@ -4,7 +4,7 @@ Flask>=2.0,<3.0
 # Database ORM and Migrations
 Flask-SQLAlchemy>=2.5
 # Flask-Migrate>=3.0 # Removed as we are not using migrations for now
-PyMySQL>=1.0 # MySQL Driver
+PyMySQL>=1.2.0 # MySQL Driver
 
 # Authentication
 Flask-Login>=0.5
